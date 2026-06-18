@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab</title>
+    <!-- EXTERNAL METHOD -->
+    <script src="js/script.js"></script>
+    <!-- EMBED METHOD -->
+    <script>
+        function writeMessage() {
+            // This code writes the text onto the browser window
+            document.write('Hello World')
+        }
+    </script>
+</head>
+<body>
+    <button onclick="writeMessage()">Embed Method</button>
+    <button onclick="javascript:document.write('Hello World')">Inline Method</button>
+    <button onclick="writeAnotherMessage()">External Method</button>
+</body>
+</html>
